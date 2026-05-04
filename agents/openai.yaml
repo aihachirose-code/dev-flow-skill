@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Governance"
+  short_description: "Role-based project workflow and Agent handoff standard"
+  default_prompt: "Use project-governance to plan, execute, test, review, and release project work through PM, Product, Architect, Engineering, QA, Reviewer, and DevOps roles."
